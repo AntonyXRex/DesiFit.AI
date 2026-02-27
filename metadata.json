@@ -1,0 +1,7 @@
+{
+  "name": "DesiFit.AI — Gen Z Fashion Assistant",
+  "description": "A multi-modal AI fashion assistant for Gen Z in India. Plan outfits with a virtual wardrobe, get recommendations from an AI stylist, and turn your sketches into shoppable looks.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
